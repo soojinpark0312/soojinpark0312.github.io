@@ -109,12 +109,14 @@ for slug, project in projects.items():
 page("index", f"""
 <div class="hero" id="home"><div class="wrap">
 <small>Motorsport Engineering</small>
-<h1>Soojin Park</h1>
+<h1>Hi, I’m Soojin Park</h1>
 <h2>Controls & Performance Engineering</h2>
-<p>I’m a PhD researcher at Loughborough University. I study how thermal control affects electric vehicle efficiency and independently analyse Formula 1 telemetry.</p>
+<div class="car" role="img" aria-label="Interactive red and black Formula 1 car"><img src="car.webp" alt=""></div>
+<script type="module" src="car.js"></script>
 <div class="actions"><a class="btn" href="projects.html">Explore projects</a>
 <a class="btn" href="cv.html">View CV</a></div></div></div>
-<div class="wrap block" id="projects"><h2>Engineering Projects</h2>{cards}</div>""")
+<div class="wrap block" id="projects"><p>I’m a PhD researcher at Loughborough University. I study how thermal control affects electric vehicle efficiency and independently analyse Formula 1 telemetry.</p>
+<h2>Engineering Projects</h2>{cards}</div>""")
 
 page("projects", '<div class="wrap detail">' + heading(pages["projects"]) + cards + '</div>')
 
