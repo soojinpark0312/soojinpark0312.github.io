@@ -56,3 +56,29 @@ td,th {padding:10px;border-bottom:var(--rule)}
  h1 {margin-bottom:32px}
  .btn {padding:12px 14px}
 }
+
+/* Centred hero adapted from Ashif Elahi's React Personal Portfolio. */
+.hero {
+  position:relative;isolation:isolate;overflow:hidden;
+  text-align:center;color:white;background:#aaa;
+  min-height:calc(100svh - 82px);display:grid;align-items:center;
+}
+.hero .wrap {text-shadow:0 2px 9px #000}
+.hero small {color:white}
+.hero h1 {margin:10px 0;font-size:clamp(38px,5.5vw,88px)}
+.hero h2 {font-size:clamp(18px,1.8vw,28px)}
+.hero .actions {justify-content:center;text-shadow:none}
+.hero .btn {border-color:white;background:#0009;border-radius:8px}
+.hero .btn:first-child {background:white;color:black}
+.hero .btn:hover {background:var(--accent);color:white}
+.car {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(125vw,230vh);aspect-ratio:70/33;z-index:-2}
+.car:before {content:"";position:absolute;inset:45% 9% 15%;background:radial-gradient(ellipse,#0008,transparent 69%);transform:rotate(-13deg)}
+.car canvas,.car img {position:absolute;inset:0;width:100%;height:100%}
+.hero:after {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,#0009,transparent 65%)}
+.block>p {margin-bottom:48px;font-size:clamp(18px,2vw,24px)}
+@media(max-width:760px){
+ .hero {min-height:clamp(430px,65svh,610px)}
+ .car {width:125vw}
+ .hero h1 {font-size:clamp(30px,8vw,50px)}
+ .hero .actions {margin-top:26px}
+}
