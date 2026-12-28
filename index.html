@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soojin Park | Engineering Portfolio</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #101216;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 24px 8%;
+    border-bottom: 1px solid #30343b;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.hero {
+    padding: 100px 8%;
+    border-bottom: 1px solid #30343b;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.15;
+}
+h2 { font-size: 28px; }
+p { color: #b8bdc7; }
+.accent { color: #ef5350; }
+section { padding: 50px 8%; }
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #1b1f26;
+    padding: 25px;
+    border-top: 3px solid #ef5350;
+    border-radius: 5px;
+}
+.button {
+    display: inline-block;
+    background: #c62828;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #30343b;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <strong>SOOJIN PARK</strong>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#motorsport">Motorsport</a>
+        <a href="#research">Research</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <span class="accent">ENGINEERING PORTFOLIO</span>
+    <h1>Controls &amp; Performance<br>Engineering</h1>
+    <p>PhD Researcher | Loughborough University</p>
+    <p>Automotive Engineering · Model-Based Control · Motorsport</p>
+    <a class="button" href="#projects">Explore Projects</a>
+</header>
+
+<section id="projects">
+    <h2>Engineering Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Telemetry &amp; Performance Analysis</h3>
+            <p>Race data analysis and driver performance evaluation.</p>
+        </div>
+        <div class="card">
+            <h3>Vehicle Dynamics &amp; Simulation</h3>
+            <p>Planned project: vehicle modelling and lap time simulation.</p>
+        </div>
+        <div class="card">
+            <h3>Control Systems Engineering</h3>
+            <p>Model-based control, system identification and optimisation.</p>
+        </div>
+    </div>
+</section>
+
+<section id="motorsport">
+    <h2>Motorsport Analysis</h2>
+    <p>Independent Formula 1 telemetry and driver performance analysis.</p>
+</section>
+
+<section id="research">
+    <h2>PhD Research</h2>
+    <p>Adaptive Optimisation of Thermal Energy Controls for BEV Efficiency,
+    in collaboration with Jaguar Land Rover.</p>
+</section>
+
+<footer>
+    <p>© 2027 Soojin Park</p>
+</footer>
+
+</body>
+</html>
