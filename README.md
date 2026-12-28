@@ -2,6 +2,18 @@
 
 GitHub Pages serves the committed HTML from the root. Edit shared content and templates in `_source/build.py`, run `python3 _source/build.py` from this directory and commit the resulting HTML with your changes.
 
-To add a project, append a tuple to `projects` with a unique URL slug, title, scope and status. Add method and results as optional fifth and sixth fields. Use trusted HTML and escape special characters in text. The generator creates both listings and the linked detail page. Remove obsolete HTML manually if changing a slug.
+Add a dictionary entry to `projects` using a unique slug. Supply title and overview, then objective, tools, method, results, insights and limitations as available. Use trusted HTML. Optional fields inside a project might look like this once the files exist:
 
-Preview with `python3 -m http.server 8000` and visit http://localhost:8000/. The circuit is an original schematic for illustration only.
+```python
+media={
+    "method": figure("assets/setup.jpg", "Description of test setup", "Test setup"),
+    "results": figure("assets/plot.svg", "Describe the trend", "Measured response")
+               + table("Measurements", ["Variable", "Value"], rows),
+},
+report="assets/report.pdf",
+code=repository_url,
+```
+
+Use a list of lists for rows and a verified URL for repository_url. Omit unavailable resources. Remove obsolete HTML manually if changing a slug.
+
+Preview with `python3 -m http.server 8000` at http://localhost:8000/.
