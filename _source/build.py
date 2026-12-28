@@ -19,7 +19,7 @@ def page(slug, body, project=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Soojin Park – Motorsport Engineering</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header><div class="wrap bar">
@@ -111,8 +111,8 @@ page("index", f"""
 <small>Motorsport Engineering</small>
 <h1>Hi, I’m Soojin Park</h1>
 <h2>Controls & Performance Engineering</h2>
-<div class="car" role="img" aria-label="Interactive red and black Formula 1 car"><img src="car.webp" alt=""></div>
-<script type="module" src="car.js"></script>
+<div class="car" data-view="0"><img draggable="false" src="views.webp" alt="Front three-quarter view of a red Formula 1 car"></div>
+<script type="module" src="car.js?v=4"></script>
 <div class="actions"><a class="btn" href="projects.html">Explore projects</a>
 <a class="btn" href="cv.html">View CV</a></div></div></div>
 <div class="wrap block" id="projects"><p>I’m a PhD researcher at Loughborough University. I study how thermal control affects electric vehicle efficiency and independently analyse Formula 1 telemetry.</p>

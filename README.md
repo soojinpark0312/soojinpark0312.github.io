@@ -20,4 +20,4 @@ Preview with `python3 -m http.server 8000` at http://localhost:8000/.
 
 ## Home page
 
-The centred overlay and paired actions adapt [Ashif Elahi’s React Personal Portfolio](https://github.com/Deadcoder001/React-Personal-Portfolio) to static HTML. See vendor/template-LICENSE.txt. The robot scene is replaced by an original single-seater model in car.js, rendered with locally bundled Three.js r160 (vendor/three-LICENSE.txt). car.webp is a still of that model for browsers without WebGL 2. Reduced motion disables pointer tracking.
+The centred overlay and paired actions adapt [Ashif Elahi’s React Personal Portfolio](https://github.com/Deadcoder001/React-Personal-Portfolio) to static HTML. See vendor/template-LICENSE.txt. The robot scene is replaced by three AI-generated studio views of a generic Formula 1 car in views.webp. Drag horizontally and release to change view. The first view works without JavaScript.
